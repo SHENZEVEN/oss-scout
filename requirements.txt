@@ -1,3 +1,0 @@
-# oss-scout 核心依赖
-# scout.py 是零外部依赖的（只用 Python 标准库 urllib + json）
-# 此文件保留供未来扩展使用
